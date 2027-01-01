@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/ha.backu.fr.ico",
     "slug": "backu-fr",
     "status": "up",
-    "uptime": "82.33%",
+    "uptime": "82.34%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "88.41%",
+    "uptimeYear": "88.57%",
     "time": 731,
     "timeDay": 739,
     "timeWeek": 633,
-    "timeMonth": 661,
+    "timeMonth": 659,
     "timeYear": 688,
     "dailyMinutesDown": {
       "2026-02-09": 1392,
@@ -73,17 +73,19 @@
     "url": "https://backu.net",
     "icon": "https://icons.duckduckgo.com/ip3/backu.net.ico",
     "slug": "backu-net",
-    "status": "up",
+    "status": "down",
     "uptime": "87.92%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 554,
+    "time": 555,
     "timeDay": 2018,
     "timeWeek": 1054,
-    "timeMonth": 780,
+    "timeMonth": 775,
     "timeYear": 609,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2027-01-01": 0
+    }
   }
 ]
